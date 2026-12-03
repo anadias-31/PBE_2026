@@ -40,7 +40,7 @@ session_start();
                         <td><?= $id?></td>
                         <td><?= $aluno['nome']?></td>
                         <td><?= $aluno['curso']?></td>
-                        <td>Depois</td>
+                        <td><a href="excluir.php?id=<?= $id ?>">Excluir</a></td>
                     </tr>
                 <?php endforeach ?>
         </tbody>
